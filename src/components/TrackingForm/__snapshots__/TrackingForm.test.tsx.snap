@@ -1,0 +1,92 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`TrackingForm should match the snapshot 1`] = `
+<div>
+  <aside
+    class="sc-bdnylu drTPGA"
+  >
+    <h2>
+      Registrar guía
+    </h2>
+    <form
+      class="sc-gtssRx dePAnW"
+    >
+      <div
+        class="sc-hKFyIn eRAqNs"
+      >
+        <input
+          class="sc-eCApGK jCQJHG"
+          maxlength="20"
+          name="guideNumber"
+          placeholder="Número de guía (mínimo 8 dígitos)"
+          type="text"
+          value=""
+        />
+      </div>
+      <div
+        class="sc-dlnjPU gaKFMH"
+      >
+        <input
+          class="sc-eCApGK jCQJHG"
+          name="origin"
+          placeholder="Origen"
+          type="text"
+          value=""
+        />
+        <input
+          class="sc-eCApGK jCQJHG"
+          name="destination"
+          placeholder="Destino"
+          type="text"
+          value=""
+        />
+      </div>
+      <input
+        class="sc-eCApGK jCQJHG"
+        name="recipient"
+        placeholder="Destinatario"
+        type="text"
+        value=""
+      />
+      <div
+        class="sc-dlnjPU gaKFMH"
+      >
+        <input
+          class="sc-eCApGK jCQJHG"
+          name="creationDate"
+          placeholder="Fecha de creación"
+          type="date"
+          value=""
+        />
+        <select
+          class="sc-jSFkmN iciUpM"
+          name="status"
+        >
+          <option
+            value="pendiente"
+          >
+            Pendiente
+          </option>
+          <option
+            value="en_transito"
+          >
+            En tránsito
+          </option>
+          <option
+            value="entregado"
+          >
+            Entregado
+          </option>
+        </select>
+      </div>
+      <button
+        class="sc-gKAblk cWqAhw"
+        disabled=""
+        type="submit"
+      >
+        Registrar guía
+      </button>
+    </form>
+  </aside>
+</div>
+`;

@@ -5,7 +5,7 @@ export const Footer: React.FC = () => {
   return (
     <FooterContainer>
       <Copyright>
-        Derechos reservados &copy; 2025 Hound Express
+        Derechos reservados &copy; {new Date().getFullYear()} Hound Express
       </Copyright>
     </FooterContainer>
   );

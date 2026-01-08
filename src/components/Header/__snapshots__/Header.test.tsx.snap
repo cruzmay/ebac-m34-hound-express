@@ -1,0 +1,140 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Header should match the snapshot 1`] = `
+<div>
+  <header
+    class="sc-bdnylu bSNqbP"
+  >
+    <div
+      class="sc-gtssRx dlxVkR"
+    >
+      <img
+        alt="Hound Express"
+        src="/assets/logo-hound-express.png"
+      />
+    </div>
+    <ul
+      class="sc-dlnjPU jbWVCa"
+    >
+      <li
+        class="sc-hKFyIn jeFiMq"
+      >
+        <a
+          href="#"
+        >
+          Inicio
+        </a>
+      </li>
+      <li
+        class="sc-hKFyIn jeFiMq"
+      >
+        <a
+          href="#"
+        >
+          Nosotros
+        </a>
+      </li>
+      <li
+        class="sc-hKFyIn jeFiMq"
+      >
+        <a
+          href="#"
+        >
+          Servicios
+          <span
+            class="sc-eCApGK fqtznB"
+          >
+            <svg
+              viewBox="0 0 640 640"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M297.4 438.6C309.9 451.1 330.2 451.1 342.7 438.6L502.7 278.6C515.2 266.1 515.2 245.8 502.7 233.3C490.2 220.8 469.9 220.8 457.4 233.3L320 370.7L182.6 233.4C170.1 220.9 149.8 220.9 137.3 233.4C124.8 245.9 124.8 266.2 137.3 278.7L297.3 438.7z"
+              />
+            </svg>
+          </span>
+        </a>
+        <ul
+          class="sc-jSFkmN kJyHbP"
+        >
+          <li
+            class="sc-hKFyIn jeFiMq"
+          >
+            <a
+              href="#"
+            >
+              Rastreo de paquetes
+            </a>
+          </li>
+          <li
+            class="sc-hKFyIn jeFiMq"
+          >
+            <a
+              href="#"
+            >
+              Panel de estado general
+            </a>
+          </li>
+          <li
+            class="sc-hKFyIn jeFiMq"
+          >
+            <a
+              href="#"
+            >
+              Lista de guias
+            </a>
+          </li>
+        </ul>
+      </li>
+      <li
+        class="sc-hKFyIn jeFiMq"
+      >
+        <a
+          href="#"
+        >
+          Preguntas
+        </a>
+      </li>
+      <li
+        class="sc-hKFyIn jeFiMq"
+      >
+        <a
+          href="#"
+        >
+          Noticias
+        </a>
+      </li>
+      <li
+        class="sc-hKFyIn jeFiMq"
+      >
+        <a
+          href="#"
+        >
+          Blog
+        </a>
+      </li>
+      <li
+        class="sc-hKFyIn jeFiMq"
+      >
+        <a
+          href="#"
+        >
+          Contacto
+        </a>
+      </li>
+    </ul>
+    <button
+      class="sc-gKAblk cUlIkr"
+    >
+      <svg
+        viewBox="0 0 640 640"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z"
+        />
+      </svg>
+    </button>
+  </header>
+</div>
+`;

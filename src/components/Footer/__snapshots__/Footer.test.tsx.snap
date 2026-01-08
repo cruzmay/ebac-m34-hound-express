@@ -1,0 +1,17 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Footer should match the snapshot 1`] = `
+<div>
+  <footer
+    class="sc-bdnylu gylcXu"
+  >
+    <p
+      class="sc-gtssRx esRKq"
+    >
+      Derechos reservados © 
+      2026
+       Hound Express
+    </p>
+  </footer>
+</div>
+`;

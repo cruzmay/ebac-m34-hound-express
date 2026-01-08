@@ -1,0 +1,26 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Banner should match the snapshot 1`] = `
+<div>
+  <section
+    class="sc-bdnylu iDVcQp"
+  >
+    <h2
+      class="sc-gtssRx lfWNTo"
+    >
+      Bienvenido a Hound Express
+    </h2>
+    <p
+      class="sc-dlnjPU eZCGcR"
+    >
+      Somos una empresa de transporte que se dedica a llevar tus productos de forma segura y confiable.
+    </p>
+    <a
+      class="sc-hKFyIn hQkFQN"
+      href="#"
+    >
+      Ver más
+    </a>
+  </section>
+</div>
+`;
